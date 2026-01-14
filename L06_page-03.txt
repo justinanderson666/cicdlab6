@@ -1,0 +1,40 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+body { font-family: Arial, sans-serif; margin: 4@px;
+background: #f4f4f4; }
+
+-container { background: white; padding: 3@px; border-radius:
+8px; box-shadow: @ 2px 1@px rgba(@,@,0,0.1); }
+
+-header { color: #333; text-align: center; }
+
+-info { background: #e8f4fd; padding: 15px; border-radius:
+5px; margin: 2@px @; }
+
+-Status { background: #d4edda; padding: 1@px; border-radius:
+5px; color: #155724; }
+
+-version { font-size: @.9em; color: #666; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1 class="header"> 7 Deployment Demo Application</h1>
+<div class="info">
+<h3>Environment: {{ env }}</h3>
+<p><strong>Version:</strong> {{ version }}</p>
+<p><strong>Deployment Time:</strong> {{ deploy_time }}</p>
+<p><strong>Container ID:</strong> {{ container_id }}</p>
+</div>
+<div class="status">
+Application is running successfully!
+</div>
+<div class="version">
+
+<p>This application demonstrates automated Docker
+deployment with GitHub Actions.</p>
+
+</div>
+
+© Global Knowledge Training LLC 99
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

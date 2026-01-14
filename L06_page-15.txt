@@ -1,0 +1,42 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+- staging
+- production
+force_deploy:
+description: 'Force deployment even if tests fail’
+required: false
+default: false
+
+type: boolean
+
+env:
+IMAGE_NAME: S{{ github.repository }}
+REGISTRY: docker.io
+
+jobs:
+test:
+runs-on: ubuntu-latest
+steps:
+- name: Checkout code
+
+uses: actions/checkout@v4
+
+- name: Set up Python
+uses: actions/setup-python@v4
+with:
+python-version: '3.11'
+
+- name: Install dependencies
+run: |
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+pip install pytest requests
+
+- name: Test application
+run: |
+python -c "import app; print('App imports successfully')"
+
+© Global Knowledge Training LLC 111
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

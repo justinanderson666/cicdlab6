@@ -1,0 +1,39 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+# Run the container
+
+docker run -d -p 8080:500@ --name demo-app deployment-demo:latest
+
+# Test the application
+
+curl http://localhost:8080/health
+
+# View in browser at http://localhost: 8080
+
+# You should see the deployment demo page
+
+# Stop and remove container
+docker stop demo-app
+
+docker rm demo-app
+
+Expected results:
+
+e docker build completes successfully
+
+° Container runs without errors
+
+e Health endpoint returns JSON response
+
+e Web page displays deployment information
+3. Initialize Git repository.
+
+3.1. In VSCode terminal, run the following code.
+git init
+git add.
+
+git commit -m "Initial commit: Flask deployment demo app"
+
+© Global Knowledge Training LLC 105
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

@@ -1,0 +1,39 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+8. Test deployment failure and recovery:
+— Make a change that will break the tests:
+— Edit app.py and introduce an error:
+— Add this line at the top level of app.py after the imports:
+from flask import Flask, render_template_string, jsonify
+import os
+
+import datetime
+
+# Add this line to test failure
+
+test_failure = undefined_variable_will_cause_import_error
+
+app = Flask(__name_)
+
+— Commit and push:
+
+git add app.py
+
+git commit -m "Test deployment failure"
+
+git push origin main
+
+— Watch the workflow fail at the test stage
+
+— Fix the code and push again to see recovery
+9. View deployment history:
+
+— Goto Actions > Deployments
+
+— Click on staging or production
+
+— See all deployments with status and details
+
+122 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

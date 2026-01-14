@@ -1,0 +1,45 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+12. Final file structure:
+
+Lab review
+
+Labé/
+
+/— .github/
+
+L_ workflows/
+— deploy. yml
+
+L L— rollback. yml
+app.py
+
+requirements. txt
+
+Dockerfile
+docker-compose. ymL
+README.md
+
+rT TT
+
+What is the primary benefit of using GitHub Environments with required reviewers?
+
+A. To speed up deployment processes
+
+B. To prevent unauthorized deployments to critical environments
+
+C. To reduce Docker image size
+
+D. To automatically fix deployment failures
+
+Correct Answer: B. To prevent unauthorized deployments to critical environments
+
+STOP
+
+You have successfully completed this lab.
+
+124
+
+© Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

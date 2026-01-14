@@ -1,0 +1,49 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+3. Monitor the automatic deployment:
+— Goto your GitHub repository in the browser
+
+— Click the Actions tab
+
+— You should see a Build and Deploy workflow running
+
+— Click on the workflow run to see detailed progress
+
+4. Observe the deployment flow:
+Build Phase:
+
+_ Tests run and pass
+
+— Docker image builds and pushes to DockerHub
+Staging Deployment:
+
+— Automatically deploys to staging environment
+
+_ Runs staging tests
+
+_ Shows deployment URL
+Production Deployment:
+
+— | Waits for manual approval (yellow circle)
+
+— & Requires your approval to proceed
+
+5. Test manual approval for production:
+
+— Inthe workflow run, you'll see production environment waiting
+
+— Click Review deployments
+
+— Select production environment
+
+— Addacomment like "Approved for production deployment"
+
+— Click Approve and deploy
+
+— Watch the production deployment proceed
+
+120
+
+© Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

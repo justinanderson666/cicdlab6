@@ -1,0 +1,44 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+def version():
+"""Version information endpoint."""
+return jsonify({
+‘app_version': os.getenv('APP_VERSION', '1.@.0'),
+"environment': os.getenv('ENVIRONMENT', '‘development'),
+"build_number': os.getenv('BUILD_NUMBER', '‘local'),
+
+"git_commit': os.getenv('GIT_COMMIT', ‘unknown’ )
+
+port = int(os.getenv('PORT', 5000) )
+app.run(host='0.0.0.0', port=port, debug=False)
+
+2.6. Save the file by pressing Ctrl+S.
+3. Create requirements file.
+
+3.1. Click the New File icon.
+
+3.2. Name the file requirements.txt.
+
+3.3. Add the following content.
+
+Flask==3.0.0
+gunicorn==21.2.0
+
+3.4. Save the file by pressing Ctrl+S.
+4. Create Dockerfile for containerization.
+
+4.1. Click the New File icon.
+
+4.2. Name the file Dockerfile.
+
+4.3. Add the following content.
+
+# Use Python slim image
+
+FROM python:3.11-slim
+
+# Set working directory
+
+© Global Knowledge Training LLC 101
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

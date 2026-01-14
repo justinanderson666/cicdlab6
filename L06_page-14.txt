@@ -1,0 +1,45 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+Task 4: Creating Automated Deployment
+Workflow
+
+In this task, you will create GitHub Actions workflows for automated deployment with
+environment-specific configurations.
+
+1. Create GitHub Actions workflow directory:
+— In VSCode Explorer, right-click in the Lab6 folder
+— Select New Folder
+— Name it .github
+— Right-click on .github folder
+— Select New Folder
+
+— Name it workflows
+
+2. Create the main deployment workflow:
+
+Right-click on workflows folder
+
+Select New File
+— Name it deploy.yml
+— Add the following comprehensive workflow:
+
+name: Build and Deploy
+
+on:
+push:
+branches: [ main ]
+pull_request:
+branches: [ main ]
+workflow_dispatch:
+inputs:
+environment:
+description: 'Environment to deploy to'
+required: true
+default: 'staging'
+type: choice
+
+options:
+
+110 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

@@ -1,0 +1,30 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+6. Test manual workflow dispatch:
+— Inthe Actions tab, click Build and Deploy
+— Click Run workflow button (top right)
+— You'll see options:
+
+* Environment: Choose staging or production
+* Force deploy: Check or uncheck
+
+— Select staging and click Run workflow
+
+— Watch the targeted deployment run
+
+7. Test the rollback workflow:
+— Goto Actions tab
+— Click Rollback Deployment
+— Click Run workflow
+— Fillin the inputs:
+
+* Environment: Choose staging
+¢ Previous version: Enter v1.0.0
+
+— Click Run workflow
+
+— Watch the rollback simulation
+
+© Global Knowledge Training LLC 121
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

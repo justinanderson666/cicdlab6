@@ -1,0 +1,50 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+10. Understanding workflow outputs:
+Successful Deployment:
+
+Build and Deploy
+test
+
+build
+deploy-staging
+
+rT TT
+SESS
+
+deploy-production (after approval)
+Failed Deployment:
+
+> Build and Deploy
+
+|— %€ test (failed here)
+
+|— [) build (skipped)
+
+| [) deploy-staging (skipped)
+L_ deploy-production (skipped)
+
+Manual Approval Pending:
+
+@® Build and Deploy
+
+— test
+
+— @ build
+
+|— depLoy-staging
+
+L_ y deploy-production (waiting for approval)
+
+11. Verify DockerHub Integration:
+
+— Goto your DockerHub repository:
+https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/flask-deployment-demo
+
+— You should see the pushed images with different tags (main, latest, etc.)
+
+— Each successful workflow run creates a new image tag
+
+© Global Knowledge Training LLC 123
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

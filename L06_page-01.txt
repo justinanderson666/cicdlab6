@@ -1,0 +1,31 @@
+Lab 6: Automate Docker Image Deployment
+with GitHub Actions
+
+Lab overview
+
+In this lab, you will explore automating Docker image deployment using GitHub Actions with
+advanced CI/CD features. You’ll create deployment pipelines, set up GitHub environments with
+protection rules, implement manual approval workflows, and trigger deployments automatically
+or manually. By the end of this lab, you’ll have a complete automated deployment system with
+staging and production environments.
+
+In this lab, you will:
+
+e Automate Docker image deployment from Cl pipeline
+
+e Trigger deployments on main branch or manually
+
+e Use GitHub environments and approval workflows
+
+e Set up staging and production deployment environments
+e Implement environment protection rules and secrets
+
+e Handle rollback and deployment status monitoring
+
+Estimated completion time
+
+60 minutes
+
+© Global Knowledge Training LLC 97
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

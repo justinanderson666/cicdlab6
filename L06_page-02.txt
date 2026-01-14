@@ -1,0 +1,38 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+Task 1: Creating and containerizing the web
+application
+
+In this task, you will create a simple web application that will be containerized and deployed
+automatically.
+
+1. To create a folder named Lab6 on the Desktop, right-click on the Desktop, click New, then
+select Folder. Name the folder Lab6. Open in VSCode.
+
+2. Create the main application file.
+2.1. In VSCode, click on the Explorer icon in the left sidebar (or press Ctrl+Shift+E).
+2.2. Click the New File icon next to Lab6 folder name.
+2.3. Name the file app.py.
+2.4. Click on app.py to open it in the editor.
+2.5. Add the following code.
+
+"""Simple Flask Web Application for Deployment Demo
+
+from flask import Flask, render_template_string, jsonify
+import os
+
+import datetime
+app = Flask(__name_ )
+
+# HTML template
+HTML_TEMPLATE = """
+<!DOCTYPE html1>
+<html>
+<head>
+<title>Deployment Demo App</title>
+
+<style>
+
+98 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

@@ -1,0 +1,36 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+3. Create DockerHub Access Token:
+
+Go to https://hub.docker.com and login
+Click your username > Account Settings
+Click Security in left sidebar
+
+¢ If you can't find Security, try: https://hub.docker.com/settings/security
+¢ Alternative: Use your DockerHub password as the token (less secure)
+
+Click New Access Token
+Name: GitHub Actions Lab6
+Permissions: Read, Write, Delete
+
+Click Generate and copy the token immediately
+
+4. Set up Github Repository Secrets:
+
+In repository Settings, click Secrets and variables > Actions
+
+Add Repository Secrets:
+
+Click New repository secret and add:
+
+* Name: DOCKERHUB_USERNAME Value: Your actual DockerHub username (e.g.,
+user123)
+* Name: DOCKERHUB_TOKEN Value: Your DockerHub access token (or password)
+
+These will be available to all environments
+
+© Global Knowledge Training LLC
+
+109
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

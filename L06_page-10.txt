@@ -1,0 +1,48 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+4. Create GitHub repository.
+4.1. Open your web browser and go to https://github.com.
+4.2. Login to your GitHub account.
+4.3. Click the + icon in the top right corner.
+4.4. Select New repository.
+4.5. Name the repository flask-deployment-demo.
+4.6. Leave it as Public.
+4.7. Do NOT initialize with README.
+4.8. Click Create repository.
+5. Connect local repository to GitHub.
+
+5.1. Copy the commands from GitHub and run in terminal (replace
+YOUR_GITHUB_USERNAME).
+
+git branch -M main
+
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/flask-
+deployment-demo. git
+
+git push -u origin main
+
+6. Set up a DockerHub account and repository. Create DockerHub account (if needed).
+6.1. Go to https://hub.docker.com.
+6.2. Click Sign Up if you don’t have an account.
+6.3. Choose a username (remember this — you'll need it later).
+6.4. Verify your email.
+Find your actual DockerHub username:
+— After logging in, your username appears in the top-right corner
+— Example: If you see "Welcome, user123", your username is use123
+— Write down your exact username - you'll need it for the next steps
+Create the DockerHub repository:
+— After logging in to DockerHub, look for "Create Repository" button
+
+* Option A: Blue button on dashboard
+
+* Option B: Click "Repositories" tab, then "Create Repository"
+
+* Option C: Click "+" icon in top navigation
+
+* Option D: Go directly to https://hub.docker.com/repository/create
+
+— Repository name: flask-deployment-demo
+
+106 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

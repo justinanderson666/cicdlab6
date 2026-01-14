@@ -1,0 +1,43 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+jobs:
+rollback:
+runs-on: ubuntu-latest
+environment: S{{ github.event.inputs.environment }}
+steps:
+- name: Rollback deployment
+run: |
+
+echo "(8) Rolling back S{{ github.event.inputs.environment }} to version S{{
+github.event.inputs.previous_version }}"
+
+echo "Simulating rollback process..."
+sleep 5
+echo "(Y) Rollback completed successfully!"
+
+- name: Verify rollback
+run: |
+echo" & Verifying rollback..."
+echo "() Rollback verification passed!"
+
+- name: Notify rollback
+run: |
+echo "@ Rollback completed!"
+echo "Environment: S{{ github.event.inputs.environment }}"
+echo "Rolled back to: ${{ github.event.inputs.previous_version }}"
+
+e Save the file by pressing Ctrl+S
+
+4. Create a status badge and README:
+— Click the New File icon in Lab6 folder
+
+— Name it README.md
+
+— Add the following content (replace YOUR_GITHUB_USERNAME and
+YOUR_DOCKERHUB_USERNAME):
+
+# Flask Deployment Demo
+
+116 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

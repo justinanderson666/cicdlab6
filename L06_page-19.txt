@@ -1,0 +1,41 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+- name: Run production smoke tests
+run: |
+echo "@ Running production smoke tests..."
+
+echo "YY All production tests passed!"
+
+- name: Notify production deployment
+run: |
+echo "€@ Production deployment successful!"
+echo "Environment: production"
+echo "Version: ${{ github.sha }}"
+e Save the file by pressing Ctrl+S
+3. Create a rollback workflow:
+— Right-click on workflows folder
+— Select New File
+— Name it rollback.yml
+— Add the following rollback workflow:
+
+name: Rollback Deployment
+
+on:
+workflow_dispatch:
+inputs:
+environment:
+description: 'Environment to rollback'
+required: true
+type: choice
+options:
+- staging
+- production
+previous_version:
+description: 'Previous version/tag to rollback to'
+required: true
+
+type: string
+
+© Global Knowledge Training LLC 115
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

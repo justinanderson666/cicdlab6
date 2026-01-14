@@ -1,0 +1,41 @@
+CI/CD: Build, Test, Deploy Lab Guide
+echo "YY Deployment to staging completed!"
+
+- name: Run staging tests
+run: |
+echo "@ Running staging environment tests..."
+
+echo "YY All staging tests passed!"
+
+- name: Notify staging deployment
+run: |
+echo "@ Staging deployment successful!"
+echo "Environment: staging"
+echo "Version: S{{ github.sha }}"
+
+deploy-production:
+if: (github.ref == 'refs/heads/main' && github.event_name == 'push’) | |
+
+(github.event_name == 'workflow_dispatch' && github.event.inputs.environment ==
+production’)
+
+needs: [build, deploy-staging]
+runs-on: ubuntu-latest
+environment:
+name: production
+url: S{{ vars. DEPLOY_URL }}
+steps:
+- name: Deploy to Production
+id: deploy
+run: |
+echo "£7 Deploying to production environment..."
+echo "Image: S{{ needs. build.outputs.image-tag }}"
+echo "Registry: ${{ vars.DOCKER_REGISTRY }}"
+echo "Simulating deployment to production server..."
+
+sleep 10
+echo "(JJ Deployment to production completed!"
+
+114 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

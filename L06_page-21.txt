@@ -1,0 +1,45 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+![Build and Deploy](https://github.com/YOUR_GITHUB_USERNAME/flask-deployment-
+demo/workflows/Build%20and%20Deploy/badge.svg)
+
+![Docker](https://img.shields.io/badge/docker-
+%230db7ed.svg?style=flat&logo=docker&logoColor=white)
+
+\[Flask](https://img.shields.io/badge/flask-
+%23000.svg?style=flat&logo=flask&logoColor=white)
+
+A demonstration of automated Docker deployment with GitHub Actions, environments, and
+approval workflows.
+
+## Features
+
+- € **Automated Deployment**: Push to main triggers staging deployment
+- @) **Environment Protection**: Production requires manual approval
+
+- & **Docker**: Containerized application with multi-platform builds
+
+- (&) **Rollback**: Manual rollback workflow for quick recovery
+
+- **Monitoring**: Health checks and deployment status
+
+- ® **Multi-Environment**: Staging and Production environments
+## Environments
+
+- **Staging**: Auto-deployed on main branch push
+
+- **Production**: Requires manual approval after staging success
+## Docker Repository
+
+- **DockerHub**: [YOUR_DOCKERHUB_USERNAME/flask-deployment-
+demo](https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/flask-deployment-demo)
+
+## Manual Deployment
+To deploy manually:
+1. Go to **Actions** tab
+
+2. Select **Build and Deploy** workflow
+
+© Global Knowledge Training LLC 117
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

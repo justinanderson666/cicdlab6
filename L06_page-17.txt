@@ -1,0 +1,40 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+type=raw,value=latest,enable={{is_default_branch}}
+
+- name: Build and push Docker image
+id: build
+uses: docker/build-push-action@v5
+with:
+context: .
+platforms: linux/amd64,linux/arm64
+push: S{{ github.event_name != 'pull_request' }}
+tags: S{{ steps.meta.outputs.tags }}
+labels: S{{ steps.meta.outputs. labels }}
+cache-from: type=gha
+cache-to: type=gha,mode=max
+build-args: |
+BUILD_NUMBER=S${{ github.run_number }}
+GIT_COMMIT=S{{ github.sha }}
+
+deploy-staging:
+if: github.ref == 'refs/heads/main' | | github.event_name == 'workflow_dispatch'
+needs: build
+runs-on: ubuntu-latest
+environment:
+name: staging
+url: S{{ vars. DEPLOY_URL }}
+steps:
+- name: Deploy to Staging
+id: deploy
+run: |
+echo "7 Deploying to staging environment..."
+echo "Image: S{{ needs. build.outputs.image-tag }}"
+echo "Registry: ${{ vars.DOCKER_REGISTRY }}"
+echo "Simulating deployment to staging server..."
+
+sleep 5
+
+© Global Knowledge Training LLC 113
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

@@ -1,0 +1,30 @@
+Lab 6: Automate Docker Image Deployment with GitHub Actions
+
+— Visibility: Public (free)
+— Description: "Flask deployment demo for Lab 6"
+
+— Click "Create"
+
+8. Test DockerHub push with your actual username:
+# First, find your DockerHub username
+docker login
+
+# Note the username shown in "Authenticating with existing credentials... [Username:
+YOUR_USERNAME]"
+
+# Build and tag with YOUR actual DockerHub username
+# Replace YOUR_DOCKERHUB_USERNAME with your actual username
+docker build -t YOUR_DOCKERHUB_USERNAME/flask-deployment-demo:test .
+
+# Example: If your username is waqar8593
+# docker build -t waqar8593/flask-deployment-demo:test .
+
+# Push to verify it works
+docker push YOUR_DOCKERHUB_USERNAME/flask-deployment-demo:test
+
+# If successful, clean up
+docker rmi YOUR_DOCKERHUB_USERNAME/flask-deployment-demo:test
+
+© Global Knowledge Training LLC 107
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

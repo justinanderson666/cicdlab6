@@ -1,0 +1,41 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+Task 3: Set Up Environments and Secrets in
+GitHub
+
+1. Create Staging Environment:
+— Goto your GitHub repository in the browser
+— Click Settings tab
+— Inthe left sidebar, click Environments
+— Click New environment
+— Name it staging
+— Click Configure environment
+Staging Environment Configuration:
+— Leave Required reviewers empty (no approval needed for staging)
+— Under Environment secrets, click Add secret
+— Add these secrets:
+
+¢ Name: DOCKER_REGISTRY Value: docker.io
+* Name: DEPLOY_URL Value: https://staging-demo.example.com
+
+— Click Save protection rules
+
+2. Create Production Environment:
+— Click New environment again
+— Name it production
+— Click Configure environment
+Production Environment Configuration:
+— Check Required reviewers
+— Add your GitHub username as a reviewer
+— Set Wait timer to 1 minutes
+— Under Environment secrets, click Add secret
+— Add these secrets:
+
+* Name: DOCKER_REGISTRY Value: docker.io
+* Name: DEPLOY URL Value: https://demo.example.com
+
+— Click Save protection rules
+
+108 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.

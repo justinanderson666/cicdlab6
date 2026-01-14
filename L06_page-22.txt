@@ -1,0 +1,42 @@
+CI/CD: Build, Test, Deploy Lab Guide
+
+3. Click **Run workflow**
+4. Choose environment and options
+5. Click **Run workflow**
+
+## Rollback
+
+To rollback a deployment:
+
+1. Go to **Actions** tab
+
+2. Select **Rollback Deployment** workflow
+3. Click **Run workflow**
+
+4. Choose environment and previous version
+5. Click **Run workflow**
+
+## Local Development
+
+“bash
+
+# Run locally
+
+pip install -r requirements.txt
+python app.py
+
+# Run with Docker
+docker build -t flask-demo .
+docker run -p 8080:5000 flask-demo
+e Replace °YOUR_GITHUB_ USERNAME?’ with your actual GitHub username
+
+e Replace °YOUR_DOCKERHUB_USERNAME? with your actual DockerHub username - Save the
+file
+
+Deployment Flow
+
+Push to main > Tests > Build Image > Deploy Staging > (Approval) > Deploy Production
+
+118 © Global Knowledge Training LLC
+
+For individual use only; may not be reprinted, reused, or distributed without the express written consent of Global Knowledge.
